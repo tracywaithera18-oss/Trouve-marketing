@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trouve Marketing - Your Growth, Our Strategy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #4A5568;
+            background-color: #f7fafc;
+        }
+        .text-purple-600 { color: #805AD5; }
+        .bg-purple-600 { background-color: #805AD5; }
+        .bg-trouve-gradient {
+            background: linear-gradient(135deg, #A855F7 0%, #6B46C1 100%);
+        }
+        .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+        .card {
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header/Nav (simple for a landing page) -->
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <!-- Simple logo/brand text -->
+            <svg class="h-8 w-8 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+            <span class="text-2xl font-bold text-gray-800">Trouve Marketing</span>
+        </div>
+        <a href="#contact" class="hidden sm:block bg-purple-600 hover:bg-purple-700 text-white font-semibold py-2 px-6 rounded-full transition-colors duration-300">
+            Book a Consultation
+        </a>
+    </nav>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section id="hero" class="bg-trouve-gradient text-white py-16 sm:py-24 text-center overflow-hidden">
+        <div class="container mx-auto px-4 fade-in-section">
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold leading-tight tracking-tight mb-4">
+                Your Growth, Our Strategy.
+            </h1>
+            <p class="text-lg sm:text-xl md:text-2xl font-medium mb-8 max-w-3xl mx-auto">
+                We help businesses like yours build strong brands, reach the right audience, and grow sales using proven marketing strategies.
+            </p>
+            <a href="#audit" class="inline-block bg-white text-purple-600 font-bold text-lg sm:text-xl py-4 px-8 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                Get Your Free Marketing Audit
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Overview Section -->
+    <section id="services" class="py-16 sm:py-24 bg-gray-100">
+        <div class="container mx-auto px-4 fade-in-section">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Core Services</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="card bg-white p-8">
+                    <div class="text-4xl text-purple-600 mb-4">🚀</div>
+                    <h3 class="text-xl font-bold mb-2">Brand Strategy & Positioning</h3>
+                    <p class="text-gray-600">Helping businesses define who they are and why they stand out in a crowded market.</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="card bg-white p-8">
+                    <div class="text-4xl text-purple-600 mb-4">💻</div>
+                    <h3 class="text-xl font-bold mb-2">Website & Landing Page Design</h3>
+                    <p class="text-gray-600">Building beautiful, high-performance web pages that convert visitors into paying customers.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="card bg-white p-8">
+                    <div class="text-4xl text-purple-600 mb-4">📱</div>
+                    <h3 class="text-xl font-bold mb-2">Social Media Marketing</h3>
+                    <p class="text-gray-600">Creating engaging content, effective campaigns, and strategies to build an online community.</p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="card bg-white p-8">
+                    <div class="text-4xl text-purple-600 mb-4">📈</div>
+                    <h3 class="text-xl font-bold mb-2">Digital Advertising</h3>
+                    <p class="text-gray-600">Running targeted Facebook, Instagram, and Google ads to drive quality leads and sales.</p>
+                </div>
+                <!-- Service Card 5 -->
+                <div class="card bg-white p-8">
+                    <div class="text-4xl text-purple-600 mb-4">✍️</div>
+                    <h3 class="text-xl font-bold mb-2">Content Creation</h3>
+                    <p class="text-gray-600">From persuasive copywriting and blog strategy to compelling video storytelling for your brand.</p>
+                </div>
+                <!-- Service Card 6 -->
+                <div class="card bg-white p-8">
+                    <div class="text-4xl text-purple-600 mb-4">🔍</div>
+                    <h3 class="text-xl font-bold mb-2">Analytics & Optimization</h3>
+                    <p class="text-gray-600">Tracking every step of your marketing journey and constantly improving results for maximum ROI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Trouve Section -->
+    <section id="why-us" class="py-16 sm:py-24">
+        <div class="container mx-auto px-4 fade-in-section">
+            <div class="lg:flex lg:items-center lg:space-x-12">
+                <div class="lg:w-1/2 mb-8 lg:mb-0">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-4">Why Businesses Trust Trouve</h2>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        At Trouve Marketing, we believe marketing shouldn't be complicated. We focus on both educating you on the "why" and executing the "how," making the entire process simple and transparent. Our approach is practical, affordable, and, most importantly, results-driven, so you can focus on running your business while we handle your growth.
+                    </p>
+                </div>
+                <div class="lg:w-1/2 bg-white p-8 rounded-xl shadow-lg border-l-4 border-purple-600">
+                    <p class="text-gray-700 italic mb-4">"Trouve Marketing helped us go from zero online presence to a consistent stream of qualified leads. Their team made the complex world of digital marketing feel simple and accessible."</p>
+                    <p class="font-semibold text-gray-800">- Jane Doe, CEO of Local Startup</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="py-16 sm:py-24 bg-gray-100">
+        <div class="container mx-auto px-4 fade-in-section">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Our Proven Process</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-8">
+                <!-- Step 1 -->
+                <div class="text-center w-full md:w-1/4">
+                    <div class="bg-purple-600 text-white font-bold text-3xl h-16 w-16 rounded-full flex items-center justify-center mx-auto mb-4">1</div>
+                    <h3 class="font-semibold text-xl mb-2">Audit</h3>
+                    <p class="text-gray-600">We review your current marketing efforts and identify opportunities for growth.</p>
+                </div>
+                <div class="hidden md:block text-purple-600 text-4xl">→</div>
+                <!-- Step 2 -->
+                <div class="text-center w-full md:w-1/4">
+                    <div class="bg-purple-600 text-white font-bold text-3xl h-16 w-16 rounded-full flex items-center justify-center mx-auto mb-4">2</div>
+                    <h3 class="font-semibold text-xl mb-2">Strategy</h3>
+                    <p class="text-gray-600">We create a clear, actionable 90-day growth plan tailored to your business.</p>
+                </div>
+                <div class="hidden md:block text-purple-600 text-4xl">→</div>
+                <!-- Step 3 -->
+                <div class="text-center w-full md:w-1/4">
+                    <div class="bg-purple-600 text-white font-bold text-3xl h-16 w-16 rounded-full flex items-center justify-center mx-auto mb-4">3</div>
+                    <h3 class="font-semibold text-xl mb-2">Execution</h3>
+                    <p class="text-gray-600">We build your brand assets, run ads, and create content to achieve your goals.</p>
+                </div>
+                <div class="hidden md:block text-purple-600 text-4xl">→</div>
+                <!-- Step 4 -->
+                <div class="text-center w-full md:w-1/4">
+                    <div class="bg-purple-600 text-white font-bold text-3xl h-16 w-16 rounded-full flex items-center justify-center mx-auto mb-4">4</div>
+                    <h3 class="font-semibold text-xl mb-2">Optimization</h3>
+                    <p class="text-gray-600">We continuously track results and scale what works to ensure sustained growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Marketing Audit Section -->
+    <section id="audit" class="py-16 sm:py-24">
+        <div class="container mx-auto px-4 fade-in-section">
+            <h2 class="text-3xl font-bold text-center mb-6 text-gray-800">What's in Your Free Marketing Audit?</h2>
+            <p class="text-center text-lg max-w-2xl mx-auto text-gray-600 mb-8">
+                Get a comprehensive review of your current digital presence, leveraging the latest tools and insights to find opportunities for growth in the AI era.
+            </p>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4">
+                    <div class="text-purple-600 text-2xl mt-1">✔️</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Website Performance & UX Analysis</h3>
+                        <p class="text-gray-600">We'll conduct a deep dive into your site's speed, mobile responsiveness, and user experience. Our audit identifies key friction points that may be costing you conversions.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4">
+                    <div class="text-purple-600 text-2xl mt-1">✔️</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">AI-Powered Social & Content Review</h3>
+                        <p class="text-gray-600">Using AI-driven insights, we'll evaluate your social media engagement, content relevance, and audience sentiment to see how you connect with your community.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4">
+                    <div class="text-purple-600 text-2xl mt-1">✔️</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">SEO & Keyword Snapshot</h3>
+                        <p class="text-gray-600">We'll provide a high-level view of your current search engine visibility, identifying the most valuable keywords you can target to attract more organic traffic and leads.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-md flex items-start space-x-4">
+                    <div class="text-purple-600 text-2xl mt-1">✔️</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-1">Personalized Actionable Report</h3>
+                        <p class="text-gray-600">You'll receive a detailed, personalized report that goes beyond data. It includes clear, easy-to-understand recommendations you can start implementing today to improve your marketing efforts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Packages Section -->
+    <section id="consultation" class="py-16 sm:py-24 bg-gray-100">
+        <div class="container mx-auto px-4 fade-in-section">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Consultation Packages</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="card bg-white p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-4">Starter Plan</h3>
+                    <p class="text-4xl font-extrabold text-purple-600 mb-2">KES 8,500</p>
+                    <p class="text-gray-600 mb-6">One-time payment</p>
+                    <ul class="text-gray-700 text-left mb-8 space-y-2">
+                        <li>✔️ 1-hour strategy call</li>
+                        <li>✔️ Actionable growth plan</li>
+                        <li>✔️ Marketing audit report</li>
+                    </ul>
+                    <a href="#contact" class="inline-block w-full bg-purple-600 hover:bg-purple-700 text-white font-semibold py-3 px-6 rounded-full transition-colors duration-300">
+                        Book Now
+                    </a>
+                </div>
+                <!-- Package 2 -->
+                <div class="card bg-purple-600 text-white p-8 text-center transform scale-105 shadow-2xl">
+                    <h3 class="text-2xl font-bold mb-4">Growth Plan</h3>
+                    <p class="text-4xl font-extrabold text-white mb-2">KES 50,000</p>
+                    <p class="text-gray-200 mb-6">Monthly retainer</p>
+                    <ul class="text-gray-200 text-left mb-8 space-y-2">
+                        <li>✔️ Monthly consulting</li>
+                        <li>✔️ Weekly check-ins</li>
+                        <li>✔️ Ongoing strategy support</li>
+                    </ul>
+                    <a href="#contact" class="inline-block w-full bg-white text-purple-600 font-semibold py-3 px-6 rounded-full transition-colors duration-300">
+                        Book Now
+                    </a>
+                </div>
+                <!-- Package 3 -->
+                <div class="card bg-white p-8 text-center">
+                    <h3 class="text-2xl font-bold mb-4">Full Marketing Setup</h3>
+                    <p class="text-4xl font-extrabold text-purple-600 mb-2">KES 85,000</p>
+                    <p class="text-gray-600 mb-6">One-time project</p>
+                    <ul class="text-gray-700 text-left mb-8 space-y-2">
+                        <li>✔️ Brand identity design</li>
+                        <li>✔️ Website/landing page</li>
+                        <li>✔️ Initial ad campaign setup</li>
+                    </ul>
+                    <a href="#contact" class="inline-block w-full bg-purple-600 hover:bg-purple-700 text-white font-semibold py-3 px-6 rounded-full transition-colors duration-300">
+                        Book Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-gray-800 text-white">
+        <div class="container mx-auto px-4 text-center fade-in-section">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-4">Ready to Grow? Let’s Get Started.</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto">
+                Take the first step towards a stronger brand and more sales. Contact us today or use the details below to make a payment.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-8 mb-8">
+                <div>
+                    <span class="block text-gray-300">Contact Number:</span>
+                    <span class="text-2xl font-bold">0702476038</span>
+                </div>
+                <div>
+                    <span class="block text-gray-300">Pay via M-Pesa:</span>
+                    <span class="text-2xl font-bold">Till No. 8617088</span>
+                </div>
+            </div>
+            <a href="#consultation" class="inline-block bg-purple-600 hover:bg-purple-700 text-white font-bold text-lg py-4 px-8 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                Schedule Your Consultation
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-400 py-8 text-center">
+    <div class="container mx-auto px-4">
+        <p>&copy; 2024 Trouve Marketing. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.2
+        });
+
+        document.querySelectorAll('.fade-in-section').forEach(section => {
+            observer.observe(section);
+        });
+    });
+</script>
+
+</body>
+</html>
